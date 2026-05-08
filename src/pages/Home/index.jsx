@@ -1,9 +1,21 @@
+import { Link } from 'react-router-dom'
 import './style.css'
 function Home(){
     return (
         <>
-        <h1>avaliação</h1>
+        <Link to={"/exercicio1"}>
+        <button> atividade1</button>
+        </Link>
+
+<>
+        <Link to={"/exercicio2"}>
+        <button> atividade2</button>
+        </Link>
         </>
+
+        </>
+
+        
     )
 }
 export default Home
