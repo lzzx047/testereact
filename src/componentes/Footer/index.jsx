@@ -2,7 +2,7 @@ import './style.css'
 function Footer(){
     return (
         <>
-        <h1>Rodapé</h1>
+        <h1>Rodapé.</h1>
         </>
     )
 }
